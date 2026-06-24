@@ -52,7 +52,7 @@
 
   --item-title-link-line-height: 1.23;
   --entry-content-line-height: 1.5;
-  --item-title-link-font-size: 28px;
+  --item-title-link-font-size: 24px;
 
   /* Layout */
   --width-body: 900px;
@@ -328,7 +328,7 @@
 
 @media (max-width: 600px) {
   :root {
-    --item-title-link-font-size: 24px;
+    --item-title-link-font-size: 20px;
     --item-padding: 15px;
   }
 }
