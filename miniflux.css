@@ -313,12 +313,17 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Cardo:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap");
 
 :root {
   --font-family:
-    "SF Pro Text", system-ui, -apple-system, sans-serif, Roboto, "Inter",
-    "Segoe UI", "Helvetica Neue", "Noto Sans", "Apple Color Emoji",
+    "Recursive", "SF Pro Text", system-ui, -apple-system, sans-serif, Roboto,
+    "Inter", "Segoe UI", "Helvetica Neue", "Noto Sans", "Apple Color Emoji",
     "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-family-serif:
+    "Iowan Old Style", "New York", "EB Garamond", "Merriweather", Georgia,
+    "Times New Roman", serif;
+  --font-family-monospace: "Google Sans Code", "SF Mono", monospace;
 }
 
 @media (max-width: 600px) {
@@ -330,7 +335,7 @@
 
 .logo {
   color: var(--logo-color);
-  font-family: "EB Garamond", serif, "New York", "Merriweather";
+  font-family: var(--font-family-serif);
   font-weight: 900;
   margin-left: 0;
   position: relative;
@@ -338,7 +343,7 @@
 .logo a,
 .logo a span {
   color: var(--logo-color);
-  font-family: "EB Garamond", serif, "New York", "Merriweather";
+  font-family: var(--font-family-serif);
   font-weight: 900;
   letter-spacing: 0;
   transition:
@@ -447,8 +452,7 @@ body .item {
 }
 .item-title,
 .entry-content {
-  font-family:
-    "New York", "EB Garamond", "Merriweather", Georgia, "Times New Roman", serif;
+  font-family: var(--font-family-serif);
 }
 
 .category {
@@ -655,6 +659,7 @@ body .page-footer ul {
 
 .entry-content pre,
 .entry-content code {
+  font-family: var(--font-family-monospace);
   border-radius: 8px;
   background-color: var(--entry-content-code-background);
   color: var(--entry-content-code-color);
@@ -668,11 +673,9 @@ body .page-footer ul {
   padding: 15px;
 }
 
-/* Blockquote: New York serif + accent container */
+/* Blockquote: Iowan Old Style serif + accent container */
 .entry-content blockquote {
-  font-family:
-    "EB Garamond", "New York", "Merriweather", Georgia, Cambria,
-    "Times New Roman", serif !important;
+  font-family: var(--font-family-serif) !important;
   border-left: 3px solid var(--md-sys-color-primary);
   margin: 0;
   padding: 8px 16px;
