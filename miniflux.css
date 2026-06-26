@@ -316,10 +316,12 @@
 @import url("https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap");
 
 :root {
-  --font-family:
-    "Recursive", "SF Pro Text", system-ui, -apple-system, sans-serif, Roboto,
+  --font-family-ui:
+    "SF Pro Text", system-ui, -apple-system, sans-serif, Roboto,
     "Inter", "Segoe UI", "Helvetica Neue", "Noto Sans", "Apple Color Emoji",
     "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-family-article:
+    "Recursive", sans-serif;
   --font-family-serif:
     "Iowan Old Style", "New York", "EB Garamond", "Merriweather", Georgia,
     "Times New Roman", serif;
@@ -335,7 +337,6 @@
 
 .logo {
   color: var(--logo-color);
-  font-family: var(--font-family-serif);
   font-weight: 900;
   margin-left: 0;
   position: relative;
@@ -343,7 +344,6 @@
 .logo a,
 .logo a span {
   color: var(--logo-color);
-  font-family: var(--font-family-serif);
   font-weight: 900;
   letter-spacing: 0;
   transition:
@@ -364,6 +364,7 @@
 }
 
 body {
+  font-family: var(--font-family-ui);
   font-size: var(--font-size-body);
   -moz-osx-font-smoothing: grayscale;
   -webkit-font-smoothing: antialiased;
@@ -450,11 +451,8 @@ body .item {
   font-size: var(--item-title-link-font-size);
   line-height: var(--item-title-link-line-height);
 }
-.item-title {
-  font-family: var(--font-family-serif);
-}
 .entry-content {
-  font-family: var(--font-family);
+  font-family: var(--font-family-article);
 }
 
 .category {
