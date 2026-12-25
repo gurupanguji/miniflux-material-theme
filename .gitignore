@@ -1,0 +1,10 @@
+
+# Agent orchestration, worktrees, and local scratch
+.DS_Store
+.orchestration/
+.worktrees/
+.screenshots/
+.build/
+build/
+.superpowers/
+.env
